@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aman Kumar Singh | Developer Portfolio</title>
+<meta name="description" content="Portfolio of Aman Kumar Singh, B.Tech CSE (AI &amp; Robotics) student.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #eef2f6;
+  --card: #ffffff;
+  --ink: #14202e;
+  --muted: #4d5d70;
+  --line: #cfd8e3;
+  --term: #14202e;
+  --term-text: #e6edf5;
+  --prompt: #ffb020;
+  --accent: #2459d6;
+  --accent-ink: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0e1722; --card: #162232; --ink: #e6edf5; --muted: #9fb0c3;
+    --line: #2a3a4f; --term: #0a111a; --accent: #6f9bff; --accent-ink: #0e1722;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 20px; }
+a { color: var(--accent); }
+a:focus-visible { outline: 3px solid var(--prompt); outline-offset: 2px; }
+header { padding: 40px 0 8px; }
+.terminal {
+  background: var(--term); color: var(--term-text); border-radius: 10px;
+  font-family: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  font-size: 0.95rem; overflow: hidden; border: 1px solid var(--line);
+}
+.terminal .bar { padding: 8px 14px; border-bottom: 1px solid #2a3a4f; color: #9fb0c3; font-size: 0.8rem; }
+.terminal .body { padding: 18px 20px 22px; }
+.terminal .cmd::before { content: "$ "; color: var(--prompt); }
+.terminal h1 {
+  font-family: "IBM Plex Sans", system-ui, sans-serif; font-weight: 600;
+  font-size: clamp(2rem, 6vw, 3.2rem); line-height: 1.1; margin: 10px 0 8px; letter-spacing: -0.02em;
+}
+.terminal .meta { color: #b9c7d8; margin: 0; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; padding: 18px 0 0; }
+nav a { text-decoration: none; font-weight: 500; color: var(--ink); border-bottom: 2px solid var(--line); padding-bottom: 2px; }
+nav a:hover { border-color: var(--accent); }
+section { padding: 36px 0 4px; }
+h2 { font-size: 1.5rem; margin: 0 0 12px; letter-spacing: -0.01em; }
+p { margin: 0 0 12px; max-width: 68ch; }
+.badges { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.badges li {
+  font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.88rem;
+  border: 1px solid var(--line); background: var(--card); padding: 5px 12px; border-radius: 999px;
+}
+.project { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; }
+.project h3 { margin: 0 0 6px; font-size: 1.15rem; }
+.project .tags { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.82rem; color: var(--muted); margin: 0 0 12px; }
+.btn {
+  display: inline-block; background: var(--accent); color: var(--accent-ink); padding: 8px 16px;
+  border-radius: 6px; text-decoration: none; font-weight: 500;
+}
+.btn:hover { filter: brightness(1.1); }
+.contact { list-style: none; padding: 0; margin: 0; }
+.contact li { margin-bottom: 6px; }
+footer { padding: 36px 0 48px; color: var(--muted); font-size: 0.9rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="terminal">
+      <div class="bar">aman@portfolio: ~</div>
+      <div class="body">
+        <div class="cmd">whoami</div>
+        <h1>Aman Kumar Singh</h1>
+        <p class="meta">K.R. Mangalam University</p>
+        <p class="meta">B.Tech CSE (AI &amp; Robotics) | Batch: YOUR_BATCH</p>
+      </div>
+    </div>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="about">
+    <h2>About me</h2>
+    <p>I’m a first-year B.Tech student in Computer Science and Engineering, specialising in AI and Robotics. This semester I learned to work in the Linux terminal, automate tasks with Bash, track my work with Git and GitHub, and pull real data from REST APIs. I’m now building towards projects that combine software with intelligent machines.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul class="badges">
+      <li>Linux</li>
+      <li>Bash</li>
+      <li>Git</li>
+      <li>GitHub</li>
+      <li>REST APIs</li>
+      <li>curl</li>
+      <li>jq</li>
+      <li>Markdown</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article class="project">
+      <h3>DeveloperPortfolio</h3>
+      <p class="tags">Linux, Bash, Git, REST API, Markdown</p>
+      <p>A public repository that documents my workstation, includes a system report script and a folder backup script, stores GitHub and JSONPlaceholder API data filtered with jq, and holds my resume and learning roadmap.</p>
+      <a class="btn" href="https://github.com/igaman03/DeveloperPortfolio">View on GitHub</a>
+    </article>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul class="contact">
+      <li>GitHub: <a href="https://github.com/igaman03">github.com/igaman03</a></li>
+      <li>LinkedIn: <a href="https://www.linkedin.com/in/aman-kumar-singh-51011b419">linkedin.com/in/aman-kumar-singh-51011b419</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Aman Kumar Singh, B.Tech CSE (AI &amp; Robotics)</div>
+</footer>
+</body>
+</html>
